@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Spiritual First-Aid Kit</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:wght@400;600;700&display=swap');
+
+        :root {
+            --primary: #dc2626; /* Medical Red */
+            --secondary: #0f172a; /* Dark Navy */
+            --accent: #0ea5e9; /* Science Blue */
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: var(--bg);
+            color: #334155;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+
+        /* Header Design */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 4px solid var(--primary);
+            padding-bottom: 20px;
+            position: relative;
+        }
+
+        .top-badge {
+            background-color: var(--primary);
+            color: white;
+            padding: 5px 15px;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            font-weight: bold;
+            border-radius: 50px;
+            letter-spacing: 1px;
+            font-family: 'Poppins', sans-serif;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.8rem;
+            color: var(--secondary);
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            color: #64748b;
+            font-weight: 500;
+            margin-top: 10px;
+        }
+
+        /* Emergency Alert Box */
+        .alert-box {
+            background-color: #fef2f2;
+            border-left: 5px solid var(--primary);
+            padding: 15px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 40px;
+            display: flex;
+            align-items: center;
+            font-weight: 600;
+            color: #7f1d1d;
+        }
+
+        .alert-icon {
+            font-size: 1.5rem;
+            margin-right: 15px;
+        }
+
+        /* Tool Cards */
+        .tool-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e2e8f0;
+            position: relative;
+            overflow: hidden;
+            page-break-inside: avoid;
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            border-bottom: 1px dashed #cbd5e1;
+            padding-bottom: 15px;
+        }
+
+        .number-badge {
+            background: var(--secondary);
+            color: white;
+            width: 35px;
+            height: 35px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-family: 'Poppins', sans-serif;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+
+        .tool-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--secondary);
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .grid-info {
+            display: grid;
+            gap: 15px;
+        }
+
+        .info-row {
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .label {
+            min-width: 80px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-right: 15px;
+            text-align: center;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .label-problem { background: #fee2e2; color: #991b1b; }
+        .label-action { background: #dcfce7; color: #166534; }
+        .label-science { background: #e0f2fe; color: #075985; }
+        .label-result { background: #fef3c7; color: #92400e; }
+
+        .content-text {
+            flex: 1;
+        }
+
+        /* Highlight Logic/Science */
+        .science-box {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            padding: 10px 15px;
+            border-radius: 8px;
+            margin-top: 10px;
+            font-size: 0.95rem;
+            color: #475569;
+        }
+
+        .science-box strong { color: var(--accent); }
+
+        /* Footer */
+        .footer-note {
+            text-align: center;
+            margin-top: 50px;
+            padding: 30px;
+            background: var(--secondary);
+            color: white;
+            border-radius: 16px;
+        }
+
+        .quote {
+            font-size: 1.1rem;
+            font-style: italic;
+            opacity: 0.9;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .author-info {
+            border-top: 1px solid rgba(255,255,255,0.2);
+            padding-top: 15px;
+            font-size: 0.9rem;
+        }
+
+        .links a {
+            color: var(--accent);
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+
+        @media print {
+            body { padding: 0; background: white; }
+            .tool-card { box-shadow: none; border: 2px solid #eee; }
+            .footer-note { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <span class="top-badge">Mental Health & Sunnah</span>
+        <h1>THE SPIRITUAL <br> <span style="color: var(--primary);">FIRST-AID KIT</span> 🚑</h1>
+        <div class="subtitle">মন খারাপ ও এনজাইটি অ্যাটাকের ৫টি ইমার্জেন্সি টুল (Science + Sunnah)</div>
+    </header>
+
+    <div class="alert-box">
+        <span class="alert-icon">⚠️</span>
+        <span>যখনই খারাপ লাগবে বা প্যানিক অ্যাটাক হবে, নিচের ধাপগুলো সিরিয়ালি ফলো করুন:</span>
+    </div>
+
+    <div class="tool-card">
+        <div class="card-header">
+            <div class="number-badge">01</div>
+            <div class="tool-title">হাইড্রো-শক থেরাপি (Wudu) 💧</div>
+        </div>
+        <div class="grid-info">
+            <div class="info-row">
+                <span class="label label-problem">Problem</span>
+                <span class="content-text">প্রচণ্ড রাগ, হিট অফ দ্য মোমেন্ট, বা চরম অস্থিরতা।</span>
+            </div>
+            <div class="info-row">
+                <span class="label label-action">Action</span>
+                <span class="content-text">কোনো কথা না বলে সোজা ঠান্ডা পানি দিয়ে ওযু করুন। মুখে পানির ঝাপটা দিন।</span>
+            </div>
+            <div class="science-box">
+                <strong>🔬 Science:</strong> ঠান্ডা পানি আপনার 'Vagus Nerve' স্টিমুলেট করে হার্ট রেট কমিয়ে দেয় (Mammalian Dive Reflex)। এটি ব্রেইনকে শান্ত হতে বাধ্য করে।
+            </div>
+        </div>
+    </div>
+
+    <div class="tool-card">
+        <div class="card-header">
+            <div class="number-badge">02</div>
+            <div class="tool-title">দ্য রেসকিউ দুআ (Dua of Yunus) 🦈</div>
+        </div>
+        <div class="grid-info">
+            <div class="info-row">
+                <span class="label label-problem">Problem</span>
+                <span class="content-text">মনে হচ্ছে দম বন্ধ হয়ে আসছে, কোনো উপায় নেই (Trapped)।</span>
+            </div>
+            <div class="info-row">
+                <span class="label label-action">Action</span>
+                <span class="content-text">পড়তে থাকুন— <em>"লা ইলাহা ইল্লা আনতা সুবহানাকা ইন্নি কুনতু মিনাজ জঅলিমিন।"</em></span>
+            </div>
+            <div class="info-row">
+                <span class="label label-result">Result</span>
+                <span class="content-text">ইউনুস (আ.)-কে আল্লাহ মাছের পেটের গভীর অন্ধকার থেকে উদ্ধার করেছিলেন। এই দুআ অন্ধকারে আলো জ্বালায়।</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="tool-card">
+        <div class="card-header">
+            <div class="number-badge">03</div>
+            <div class="tool-title">গ্রাউন্ডিং পজিশন (Prolonged Sujood) 🙇</div>
+        </div>
+        <div class="grid-info">
+            <div class="info-row">
+                <span class="label label-problem">Problem</span>
+                <span class="content-text">ওভারথিংকিং বা মাথায় তীব্র চাপ ও যন্ত্রণা।</span>
+            </div>
+            <div class="info-row">
+                <span class="label label-action">Action</span>
+                <span class="content-text">ফ্লোর বা জায়নামাজে কপাল ঠেকিয়ে দীর্ঘক্ষণ সিজদায় পড়ে থাকুন।</span>
+            </div>
+            <div class="science-box">
+                <strong>🔬 Science:</strong> এই পজিশনে ব্রেইনে রক্ত সঞ্চালন বাড়ে এবং 'Earth' এর সাথে কানেকশন তৈরি হয় যা বডির স্ট্যাটিক এনার্জি ডিসচার্জ করতে সাহায্য করে।
+            </div>
+        </div>
+    </div>
+
+    <div class="tool-card">
+        <div class="card-header">
+            <div class="number-badge">04</div>
+            <div class="tool-title">সাউন্ড হিলিং (Quran Therapy) 🎧</div>
+        </div>
+        <div class="grid-info">
+            <div class="info-row">
+                <span class="label label-problem">Problem</span>
+                <span class="content-text">একাকীত্ব বা শূন্যতা (Loneliness)।</span>
+            </div>
+            <div class="info-row">
+                <span class="label label-action">Action</span>
+                <span class="content-text">সূরা 'আদ-দোহা' বা 'আর-রহমান' এর তিলাওয়াত শুনুন। অথবা নিজের বুকে হাত রেখে 'আল্লাহ' নাম বা ইস্তেগফার জপ করুন।</span>
+            </div>
+            <div class="science-box">
+                <strong>🧠 Logic:</strong> রিদমিক সাউন্ড এবং আল্লাহর নাম হার্টবিট রিদম শান্ত করতে সাহায্য করে।
+            </div>
+        </div>
+    </div>
+
+    <div class="tool-card">
+        <div class="card-header">
+            <div class="number-badge">05</div>
+            <div class="tool-title">ইনস্ট্যান্ট চ্যারিটি (Sadaqah) 🤝</div>
+        </div>
+        <div class="grid-info">
+            <div class="info-row">
+                <span class="label label-problem">Problem</span>
+                <span class="content-text">অজানা ভয় বা বিপদ আশঙ্কা।</span>
+            </div>
+            <div class="info-row">
+                <span class="label label-action">Action</span>
+                <span class="content-text">সাথে সাথে কিছু টাকা দান করুন (bkash/নগদ বা কাউকে)।</span>
+            </div>
+            <div class="info-row">
+                <span class="label label-result">Belief</span>
+                <span class="content-text">"দান বিপদকে ঠেকিয়ে দেয়।" এটি আপনার সাবকনশাস মাইন্ডকে সিগন্যাল দেয় যে আপনি নিরাপদ আছেন।</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-note">
+        <span class="quote">"মন খারাপ কোনো রোগ নয়, এটি আল্লাহর কাছে ফিরে যাওয়ার সিগন্যাল। প্যানিক করবেন না, রবের সাথে কানেক্ট করুন।"</span>
+        
+        <div class="author-info">
+            <strong>ইহতিশামুল হক নাঈম</strong><br>
+            AI Engineer & Islamic Scholar
+            <div class="links" style="margin-top: 10px;">
+                <a href="https://www.youtube.com/@IHTISHAMUL">YouTube</a> • 
+                <a href="https://www.facebook.com/naeemazhar2">Facebook</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
